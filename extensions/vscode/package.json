@@ -119,6 +119,6 @@
     "linkify-it": ">=5.0.2 <6"
   },
   "dependencies": {
-    "preact": "^10.29.8"
+    "preact": "^11.2.0"
   }
 }
